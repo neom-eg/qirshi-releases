@@ -1,11 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/neom-eg/qirshi-releases/main/qirshi-1.1.apk",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/neom-eg/qirshi-releases/main/qirshi-1.2.apk",
   "changelog": [
-    "التطبيق بقى يعرف لو فيه نسخة جديدة وينزّلها من جوه",
-    "شاشة «الجديد في النسخة» بعد كل تحديث",
-    "صلّحنا اختيار نوع القفل في الإعدادات",
-    "الباك أب التلقائي بقى أسرع"
+    "شاشة الترحيب اتعملت من الأول: أوضح، وأسرع، وتعرّفك على قرشي في شاشة واحدة",
+    "خطوة قصيرة بتشرح الالتزامات الثابتة قبل ما تقفل التطبيق",
+    "حركة بسيطة أول ما التطبيق يفتح"
   ]
 }
