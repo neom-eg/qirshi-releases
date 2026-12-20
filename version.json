@@ -1,11 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://raw.githubusercontent.com/neom-eg/qirshi-releases/main/qirshi-1.3.apk?v=4",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://raw.githubusercontent.com/neom-eg/qirshi-releases/main/qirshi-1.4.apk?v=5",
   "changelog": [
-    "زر التحديث بقى في الشاشة الرئيسية بلون مختلف، وبيختفي خالص لما مفيش تحديث",
-    "بتشوف التنزيل بنسبة ٪، وبعدها زرار «التثبيت»",
-    "لو حصلت أي مشكلة بتظهر على الشاشة بسببها، مش بتسكت",
-    "بنطلب منك تسمح لقرشي بالتثبيت لو الجهاز بيطلب كده"
+    "نسخة اختبار عشان تجرب زرار التحديث من جوه التطبيق",
+    "مفيش تغييرات في الشكل ولا في الحساب"
   ]
 }
