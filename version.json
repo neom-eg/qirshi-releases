@@ -1,7 +1,7 @@
 {
   "versionCode": 3,
   "versionName": "1.2",
-  "apkUrl": "https://raw.githubusercontent.com/neom-eg/qirshi-releases/main/qirshi-1.2.apk",
+  "apkUrl": "https://raw.githubusercontent.com/neom-eg/qirshi-releases/main/qirshi-1.2.apk?v=3",
   "changelog": [
     "شاشة الترحيب اتعملت من الأول: أوضح، وأسرع، وتعرّفك على قرشي في شاشة واحدة",
     "خطوة قصيرة بتشرح الالتزامات الثابتة قبل ما تقفل التطبيق",
