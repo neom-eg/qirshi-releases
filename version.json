@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/neom-eg/qirshi-releases/main/qirshi-1.1.apk",
+  "changelog": [
+    "التطبيق بقى يعرف لو فيه نسخة جديدة وينزّلها من جوه",
+    "شاشة «الجديد في النسخة» بعد كل تحديث",
+    "صلّحنا اختيار نوع القفل في الإعدادات",
+    "الباك أب التلقائي بقى أسرع"
+  ]
+}
